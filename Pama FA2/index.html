@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clinic Appointment</title>
+</head>
+
+<body>
+
+<h2>Appointment Booking Form</h2>
+
+<form onsubmit="return printSummary()">
+
+<label for="name">Patient Name:</label><br>
+<input type="text" id="name" required><br><br>
+
+<label for="idnum">ID #:</label><br>
+<input type="text" id="idnum" required><br><br>
+
+<label for="service">Service:</label><br>
+<select id="service">
+<option>Dental Check-up</option>
+<option>Eye Check-up</option>
+<option>Physical Exam</option>
+</select><br><br>
+
+<label for="sessions">Sessions (Max of 3):</label><br>
+<input type="number" id="sessions" min="1" max="3" required><br><br>
+
+<label for="type">Customer Type:</label><br>
+<select id="type">
+<option>Regular</option>
+<option>PWD/Senior</option>
+</select><br><br>
+
+<input type="submit" value="Book Appointment">
+
+</form>
+
+<hr>
+
+<h2>APPOINTMENT SUMMARY</h2>
+<div id="output"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
